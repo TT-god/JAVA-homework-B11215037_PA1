@@ -1,12 +1,16 @@
- 
+package account;
 public class Account{
-public static void main(String[] args){
-String name
-int bankBalance;
+	public static void main(String[] args){
+		String name
+		int bankBalance;
 
-void getBalance();
-void getName();
-void deposit(int depositMoney);
-void computeInterest();
-}
+		int getBalance();
+		String getName();
+		void withdraw(int withdrawMoney);
+		void deposit(int depositMoney);
+		void computeInterest();
+		String getName(){
+			return name;
+		} 
+	}
 }
